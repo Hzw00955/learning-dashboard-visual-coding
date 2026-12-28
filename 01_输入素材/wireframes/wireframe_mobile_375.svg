@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 900" width="420" height="900" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="420" height="900" fill="#EDF1F6"/>
+  <text x="18" y="24" font-size="12" fill="#64748B">线框稿 · 移动 375×812（无页面级横向滚动）</text>
+  <g transform="translate(22,36)">
+    <rect x="0" y="0" width="376" height="812" rx="22" fill="#FFFFFF" stroke="#94A3B8"/>
+    <rect x="12" y="12" width="352" height="64" rx="12" fill="#123A63"/>
+    <text x="24" y="40" font-size="16" font-weight="700" fill="#FFFFFF">暮课 · 学情看板</text>
+    <text x="24" y="62" font-size="10" fill="#B9D2EC">有效 1080 条 · 清理非法 10 行 · 缺考 36 条</text>
+    <rect x="12" y="84" width="352" height="150" rx="10" fill="#F8FAFC" stroke="#DDE6EF"/>
+    <text x="24" y="104" font-size="12" fill="#334155">筛选（单列堆叠）</text>
+    <g font-size="10" fill="#475569"><text x="24" y="126">☐ 高二(1)班 ☐ 高二(2)班 ☐ 高二(3)班</text><text x="24" y="146">☐ 男 ☐ 女</text><text x="24" y="166">☐ 第一次月考 ☐ 期中考试 ☐ 第二次月考</text><text x="24" y="186">☐ 第三次月考 ☐ 期末考试 ☐ 模拟考</text><text x="24" y="206">☐ 函数与导数 ☐ 三角函数 ☐ 数列 ☐ 立体几何 …</text><text x="24" y="224">当前筛选：全部</text></g>
+    <g fill="#F8FAFC" stroke="#DDE6EF"><rect x="12" y="242" width="170" height="52" rx="8"/><rect x="192" y="242" width="172" height="52" rx="8"/><rect x="12" y="302" width="170" height="52" rx="8"/><rect x="192" y="302" width="172" height="52" rx="8"/><rect x="12" y="362" width="352" height="52" rx="8"/></g>
+    <g font-size="10" fill="#64748B"><text x="22" y="262">人数 179</text><text x="202" y="262">平均分 118.2</text><text x="22" y="322">及格率 92.7%</text><text x="202" y="322">优秀率 51.9%</text><text x="22" y="382">环比 +3.5 分</text></g>
+    <rect x="12" y="424" width="352" height="96" rx="10" fill="#F8FAFC" stroke="#DDE6EF"/><text x="24" y="444" font-size="11" fill="#334155">图表①（可横向滑动，min-width 660）</text><rect x="24" y="456" width="328" height="50" fill="#E7F0F9"/>
+    <rect x="12" y="530" width="352" height="70" rx="10" fill="#F8FAFC" stroke="#DDE6EF"/><text x="24" y="550" font-size="11" fill="#334155">洞察卡</text>
+    <rect x="12" y="610" width="352" height="60" rx="10" fill="#F8FAFC" stroke="#DDE6EF"/><text x="24" y="630" font-size="11" fill="#334155">搜索 + 排序 + 导出按钮</text>
+    <rect x="12" y="680" width="352" height="88" rx="10" fill="#F8FAFC" stroke="#DDE6EF"/><text x="24" y="700" font-size="11" fill="#334155">明细表（容器内横向滚动，页面不横滚）</text>
+    <text x="188" y="792" font-size="9" fill="#64748B" text-anchor="middle">页脚：数据合成示例（种子 10965）· 2026-12-28</text>
+  </g>
+</svg>

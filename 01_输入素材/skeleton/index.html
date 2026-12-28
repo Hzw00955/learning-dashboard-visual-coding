@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>暮课 · 学情看板（起始工程空壳）</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="brand"><span class="logo" aria-hidden="true">暮</span><h1>暮课 · 学情看板</h1><p>教育成绩 · Visual Coding 数据看板（空壳）</p></div>
+    <div class="statusbar" id="statusbar" data-status="loading" data-filter="all">正在读取数据…</div>
+  </header>
+  <main>
+    <section class="card" id="filter-card" aria-label="筛选">
+      <h2>筛选</h2>
+      <div id="filter-groups"></div>
+      <p id="filter-summary">当前筛选：全部</p>
+    </section>
+    <section id="kpi-row" aria-label="核心指标"></section>
+    <section id="charts" class="charts">
+      <article class="card chart" id="chart-hist"><h2>分数分布</h2></article>
+      <article class="card chart" id="chart-box"><h2>分班箱线图</h2></article>
+      <article class="card chart" id="chart-radar"><h2>三能力维度</h2></article>
+      <article class="card chart chart-wide" id="chart-trend"><h2>历次考试均分趋势</h2></article>
+      <article class="card chart" id="chart-grade"><h2>班级等级分布</h2></article>
+      <article class="card chart chart-wide" id="chart-heat"><h2>班级 × 知识点 均分热力图</h2></article>
+    </section>
+    <section id="insights" aria-label="洞察"></section>
+    <section class="card" id="table-card" aria-label="成绩明细">
+      <h2>成绩明细</h2>
+      <div id="table-tools"></div>
+      <div id="table-wrap"></div>
+      <div id="table-pager"></div>
+    </section>
+  </main>
+  <footer id="app-footer"></footer>
+  <script src="./data/students_scores.js"></script>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

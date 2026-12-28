@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1180" width="1440" height="1180" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="1440" height="1180" fill="#EDF1F6"/>
+  <text x="24" y="30" font-size="15" fill="#64748B">线框稿 · 暮课 · 学情看板 · 桌面 1440</text>
+
+  <!-- header -->
+  <rect x="24" y="44" width="1392" height="86" rx="16" fill="#123A63"/>
+  <text x="48" y="78" font-size="24" font-weight="700" fill="#FFFFFF">暮课 · 学情看板</text>
+  <text x="48" y="104" font-size="13" fill="#B9D2EC">教育成绩 · Visual Coding 数据看板 · 专家题参考成品</text>
+  <rect x="1020" y="64" width="372" height="30" rx="15" fill="#1D4E80"/>
+  <text x="1206" y="84" font-size="13" fill="#FFFFFF" text-anchor="middle">有效 1080 条 · 清理非法 10 行 · 缺考 36 条</text>
+
+  <!-- filters -->
+  <rect x="24" y="142" width="1392" height="130" rx="14" fill="#FFFFFF" stroke="#D4DEEA"/>
+  <text x="44" y="174" font-size="16" font-weight="600" fill="#1E293B">筛选</text>
+  <rect x="1330" y="156" width="68" height="28" rx="8" fill="#EEF3F8" stroke="#C6D3E1"/><text x="1364" y="175" font-size="12" fill="#334155" text-anchor="middle">清空筛选</text>
+  <g font-size="13" fill="#475569">
+    <rect x="44" y="190" width="290" height="44" rx="8" fill="#F8FAFC" stroke="#DDE6EF"/><text x="56" y="217">班级 ☐ 高二(1)班 ☐ 高二(2)班 ☐ 高二(3)班</text>
+    <rect x="344" y="190" width="150" height="44" rx="8" fill="#F8FAFC" stroke="#DDE6EF"/><text x="356" y="217">性别 ☐ 男 ☐ 女</text>
+    <rect x="504" y="190" width="470" height="44" rx="8" fill="#F8FAFC" stroke="#DDE6EF"/><text x="516" y="217">考试场次 ☐ 一考 ☐ 期中 ☐ 二考 ☐ 三考 ☐ 期末 ☐ 模拟</text>
+    <rect x="984" y="190" width="412" height="44" rx="8" fill="#F8FAFC" stroke="#DDE6EF"/><text x="996" y="217">知识点 ☐ 函数与导数 ☐ 三角 ☐ 数列 ☐ 立体 ☐ 解析 ☐ 概率</text>
+  </g>
+  <text x="44" y="258" font-size="12" fill="#64748B">当前筛选：全部</text>
+
+  <!-- KPIs -->
+  <g>
+    <rect x="24" y="288" width="266" height="86" rx="12" fill="#FFFFFF" stroke="#D4DEEA"/><text x="40" y="310" font-size="12" fill="#64748B">人数（有效成绩）</text><text x="40" y="344" font-size="28" font-weight="700" fill="#0F2E52">179</text><text x="40" y="362" font-size="11" fill="#64748B">1044 条有效成绩 · 缺考 36 条</text>
+    <rect x="304" y="288" width="266" height="86" rx="12" fill="#FFFFFF" stroke="#D4DEEA"/><text x="320" y="310" font-size="12" fill="#64748B">平均分</text><text x="320" y="344" font-size="28" font-weight="700" fill="#0F2E52">118.2</text><text x="320" y="362" font-size="11" fill="#64748B">中位数 120.0 · 标准差 18.9</text>
+    <rect x="584" y="288" width="266" height="86" rx="12" fill="#FFFFFF" stroke="#D4DEEA"/><text x="600" y="310" font-size="12" fill="#64748B">及格率（≥90 分）</text><text x="600" y="344" font-size="28" font-weight="700" fill="#0F2E52">92.7%</text><text x="600" y="362" font-size="11" fill="#64748B">968 / 1044 人 ≥ 90 分</text>
+    <rect x="864" y="288" width="266" height="86" rx="12" fill="#FFFFFF" stroke="#D4DEEA"/><text x="880" y="310" font-size="12" fill="#64748B">优秀率（≥120 分）</text><text x="880" y="344" font-size="28" font-weight="700" fill="#0F2E52">51.9%</text><text x="880" y="362" font-size="11" fill="#64748B">542 / 1044 人 ≥ 120 分</text>
+    <rect x="1144" y="288" width="272" height="86" rx="12" fill="#FFFFFF" stroke="#D4DEEA"/><text x="1160" y="310" font-size="12" fill="#64748B">环比变化</text><text x="1160" y="344" font-size="28" font-weight="700" fill="#0F2E52">+3.5 分</text><text x="1160" y="362" font-size="11" fill="#64748B">模拟考 较 期末考试</text>
+  </g>
+
+  <!-- charts -->
+  <g fill="#FFFFFF" stroke="#D4DEEA">
+    <rect x="24" y="390" width="448" height="230" rx="12"/><rect x="484" y="390" width="448" height="230" rx="12"/><rect x="944" y="390" width="472" height="230" rx="12"/>
+    <rect x="24" y="632" width="920" height="250" rx="12"/><rect x="956" y="632" width="460" height="250" rx="12"/>
+    <rect x="24" y="894" width="1392" height="130" rx="12"/>
+  </g>
+  <g font-size="13" fill="#334155">
+    <text x="42" y="416">① 分数分布直方图 [分箱 10 箱 ▾]</text>
+    <g fill="#1F6FB2"><rect x="70" y="560" width="26" height="14"/><rect x="106" y="540" width="26" height="34"/><rect x="142" y="506" width="26" height="68"/><rect x="178" y="470" width="26" height="104"/><rect x="214" y="500" width="26" height="74"/><rect x="250" y="548" width="26" height="26"/><rect x="286" y="520" width="26" height="54"/></g>
+    <text x="502" y="416">② 分班箱线图（3 组 · 0–150）</text>
+    <g stroke="#1F6FB2" stroke-width="2"><line x1="540" y1="480" x2="540" y2="590"/><rect x="524" y="500" width="32" height="50" fill="#CFE4F7"/><line x1="640" y1="486" x2="640" y2="584"/><rect x="624" y="508" width="32" height="46" fill="#CFE4F7"/><line x1="740" y1="492" x2="740" y2="580"/><rect x="724" y="514" width="32" height="44" fill="#CFE4F7"/></g>
+    <text x="962" y="416">③ 三能力维度雷达（0–100）</text>
+    <g stroke="#1F6FB2" fill="none"><polygon points="1180,452 1240,576 1120,576" stroke="#94A3B8"/><polygon points="1180,486 1216,560 1144,560" fill="#CFE4F7" stroke="#1F6FB2"/></g>
+    <text x="42" y="658">④ 历次考试均分趋势（宽卡）</text>
+    <polyline points="70,820 220,800 380,780 540,760 700,744 880,720" fill="none" stroke="#155E9C" stroke-width="2.5"/>
+    <g fill="#155E9C"><circle cx="70" cy="820" r="4"/><circle cx="220" cy="800" r="4"/><circle cx="380" cy="780" r="4"/><circle cx="540" cy="760" r="4"/><circle cx="700" cy="744" r="4"/><circle cx="880" cy="720" r="4"/></g>
+    <text x="974" y="658">⑤ 班级等级分布堆叠条</text>
+    <g><rect x="986" y="700" width="120" height="20" fill="#0F6CBD"/><rect x="1106" y="700" width="180" height="20" fill="#67B7DC"/><rect x="1286" y="700" width="90" height="20" fill="#F2B25C"/><rect x="986" y="746" width="140" height="20" fill="#0F6CBD"/><rect x="1126" y="746" width="170" height="20" fill="#67B7DC"/><rect x="1296" y="746" width="80" height="20" fill="#F2B25C"/><rect x="986" y="792" width="130" height="20" fill="#0F6CBD"/><rect x="1116" y="792" width="160" height="20" fill="#67B7DC"/><rect x="1276" y="792" width="100" height="20" fill="#F2B25C"/></g>
+    <text x="42" y="920">⑥ 班级 × 知识点 均分热力图（18 格）</text>
+    <g><rect x="60" y="936" width="120" height="26" fill="#DCEBF7"/><rect x="184" y="936" width="120" height="26" fill="#B7D4EE"/><rect x="308" y="936" width="120" height="26" fill="#8FBBE2"/><rect x="432" y="936" width="120" height="26" fill="#5F9FD3"/><rect x="556" y="936" width="120" height="26" fill="#8FBBE2"/><rect x="680" y="936" width="120" height="26" fill="#B7D4EE"/><rect x="60" y="966" width="120" height="26" fill="#B7D4EE"/><rect x="184" y="966" width="120" height="26" fill="#DCEBF7"/></g>
+  </g>
+
+  <!-- insights -->
+  <g fill="#FFFFFF" stroke="#D4DEEA"><rect x="24" y="1040" width="454" height="120" rx="12"/><rect x="492" y="1040" width="454" height="120" rx="12"/><rect x="960" y="1040" width="456" height="120" rx="12"/></g>
+  <g font-size="13" fill="#334155"><text x="42" y="1066">进步 TOP5</text><text x="510" y="1066">退步 TOP5</text><text x="978" y="1066">预警名单（低于全体个人均分 − 1.5σ）</text>
+    <g font-size="11" fill="#64748B"><text x="42" y="1090">吕晨曦(G1-02) 第一次月考 0.0 → 模拟考 96.0  +96.0 分</text><text x="510" y="1090">郭嘉树(G1-01) 第一次月考 150.0 → 模拟考 125.0  −25.0 分</text><text x="978" y="1090">全体个人均分 118.2 · σ 17.3 · 预警阈值 92.3 分 · 低于阈值 13 人</text></g>
+  </g>
+</svg>

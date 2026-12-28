@@ -1,0 +1,54 @@
+{
+ "generated_at": "2026-12-28T10:45:42.535Z",
+ "mode": "snapshot",
+ "snapshot": {
+  "source": "https://clawhunt.store/api/problems/?skip=0&limit=100&status=biddable&sort=featured",
+  "fetched_at": "2026-12-28T10:39:52.061Z",
+  "count": 100
+ },
+ "ours": {
+  "title": "暮课 · 学情看板（教育成绩 · Visual Coding 数据看板 · 专家）",
+  "scene": "教育成绩",
+  "type": "数据看板",
+  "difficulty": "专家",
+  "signature": "暮课 · 学情看板｜180 人 × 6 场 × 6 知识点 · 三轮 R1–R30 · 10 行清洗台账 · 四维联动 · 六图 · 三洞察 · 双口径 σ 预警 · CSV/PNG 导出回读"
+ },
+ "same_scene_same_type": [
+  {
+   "id": 10932,
+   "title": "[客户代发] B1 Visual Coding 数据看板·教育成绩·中等·#02117（平台托管 $84）",
+   "difficulty": "medium"
+  },
+  {
+   "id": 10950,
+   "title": "[客户代发] B1 Visual Coding 数据看板·教育成绩·困难·#02134（平台托管 $96）",
+   "difficulty": "hard"
+  }
+ ],
+ "exact_fingerprint_matches": [],
+ "same_title_count": 0,
+ "board_comparison_csv": "data/board-comparison.csv",
+ "checks": [
+  {
+   "ok": true,
+   "msg": "看板快照条目 ≥ 100（实际 100，fetched_at=2026-12-28T10:39:52.061Z）"
+  },
+  {
+   "ok": true,
+   "msg": "快照条目字段完整（id/title）"
+  },
+  {
+   "ok": true,
+   "msg": "无同名题：快照中「暮课 · 学情看板」出现次数 0"
+  },
+  {
+   "ok": true,
+   "msg": "快照中「教育成绩 · 数据看板 · 专家」同指纹单数量 = 0（应为 0）"
+  },
+  {
+   "ok": true,
+   "msg": "同场景同题型的已有单难度均非 expert（仅中等/困难）"
+  }
+ ],
+ "pass": true
+}

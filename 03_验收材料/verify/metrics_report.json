@@ -1,0 +1,167 @@
+{
+  "ok": true,
+  "generated_at": "2026-12-28T10:45:21.131Z",
+  "checks": 7,
+  "passed": 7,
+  "failed": 0,
+  "results": [
+    {
+      "name": "清洗台账：原始 1090 行 → 有效 1080 / 非法 10 / 缺考 36",
+      "ok": true,
+      "detail": {
+        "errors": 10,
+        "error_lines": [
+          60,
+          193,
+          315,
+          450,
+          528,
+          668,
+          751,
+          890,
+          1012,
+          1082
+        ]
+      }
+    },
+    {
+      "name": "列序/词表：12 列固定顺序，班级 3 × 性别 2 × 考试 6 × 知识点 6",
+      "ok": true,
+      "detail": {
+        "exams": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "kps": [
+          "函数与导数",
+          "三角函数",
+          "数列",
+          "立体几何",
+          "解析几何",
+          "概率统计"
+        ]
+      }
+    },
+    {
+      "name": "6 个筛选组合重算 = expected_metrics.json（记录数/人数/均分/中位数/标准差/比率/环比/展示串）",
+      "ok": true,
+      "detail": {
+        "all": {
+          "records": 1080,
+          "students": 179,
+          "mean_display": "118.2",
+          "pass": "92.7%",
+          "excellent": "51.9%",
+          "delta": "+3.5 分"
+        },
+        "c1_mid": {
+          "records": 60,
+          "students": 58,
+          "mean_display": "112.9",
+          "pass": "91.4%",
+          "excellent": "36.2%",
+          "delta": "—"
+        },
+        "c1_mid_func": {
+          "records": 22,
+          "students": 21,
+          "mean_display": "118.3",
+          "pass": "95.2%",
+          "excellent": "47.6%",
+          "delta": "—"
+        },
+        "c3_f_ex": {
+          "records": 11,
+          "students": 11,
+          "mean_display": "131.3",
+          "pass": "100.0%",
+          "excellent": "81.8%",
+          "delta": "—"
+        },
+        "c2_exam": {
+          "records": 120,
+          "students": 59,
+          "mean_display": "122.1",
+          "pass": "93.1%",
+          "excellent": "62.1%",
+          "delta": "+3.2 分"
+        },
+        "empty_combo": {
+          "records": 0,
+          "students": 0,
+          "mean_display": "—",
+          "pass": "—",
+          "excellent": "—",
+          "delta": "—"
+        }
+      }
+    },
+    {
+      "name": "全量口径数值：179 人 / 1044 有效 / 均分 118.2 / 及格 92.7% / 优秀 51.9% / 环比 +3.5",
+      "ok": true,
+      "detail": {
+        "mean": "118.2",
+        "median": "120.0",
+        "std": "18.9",
+        "pass": "92.7%",
+        "excellent": "51.9%",
+        "delta": "+3.5 分"
+      }
+    },
+    {
+      "name": "图表聚合：直方图总和=1044；雷达 3 维；热力 18 格；等级分布合计=1044（有效成绩）",
+      "ok": true,
+      "detail": {
+        "hist_total": 1044,
+        "radar": {
+          "concept": "78.9",
+          "logic": "79.0",
+          "apply": "78.6"
+        },
+        "heat_cells": 18,
+        "grade_rows": 3,
+        "box_counts": [
+          348,
+          348,
+          348
+        ]
+      }
+    },
+    {
+      "name": "洞察口径：进步/退步各 5 人（≥2 场有效，并列按学号）；预警 13 人（个人均分 < 全体个人均分均值−1.5×样本σ，阈值 92.3）",
+      "ok": true,
+      "detail": {
+        "progress": [
+          "G1-02:+96",
+          "G3-37:+38",
+          "G3-28:+37",
+          "G2-27:+36",
+          "G2-38:+36"
+        ],
+        "regress": [
+          "G1-01:-25",
+          "G1-49:-17",
+          "G2-04:-12",
+          "G1-13:-7",
+          "G3-43:-7"
+        ],
+        "sigma": {
+          "threshold": "92.3",
+          "count": 13,
+          "sigma": "—"
+        }
+      }
+    },
+    {
+      "name": "期望文件与数据模块同源：expected_metrics.json 的 parse_stats/seed 可追溯",
+      "ok": true,
+      "detail": {
+        "seed": 10965
+      }
+    }
+  ]
+}

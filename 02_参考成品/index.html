@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="暮课 · 学情看板：教育成绩 Visual Coding 数据看板参考成品（零第三方依赖）">
+  <title>暮课 · 学情看板（教育成绩 · 专家题参考成品）</title>
+  <link rel="stylesheet" href="src/theme.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div id="loading" role="status" aria-live="polite">
+    <div class="loading-bar"><i id="loading-fill"></i></div>
+    <span id="loading-text">正在载入数据与图表…</span>
+  </div>
+
+  <div id="app" data-scene="教育成绩" data-type="数据看板" data-difficulty="专家">
+    <header class="app-header">
+      <div class="brand">
+        <p class="eyebrow">暮课 · MUKE EDUCATION</p>
+        <h1>暮课 · 学情看板</h1>
+        <p class="sub">教育成绩 · Visual Coding 数据看板 · 专家题参考成品</p>
+      </div>
+      <div class="header-meta">
+        <span id="data-status" class="status-pill">数据载入中…</span>
+        <span class="status-pill muted">合成数据 · 种子 10965</span>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="card filter-card" aria-labelledby="filter-title">
+        <div class="section-head">
+          <h2 id="filter-title">筛选</h2>
+          <button id="btn-reset" type="button" class="btn ghost">清空筛选</button>
+        </div>
+        <div id="filters" class="filter-grid">
+          <fieldset id="filter-class" data-group="class">
+            <legend>班级</legend>
+            <div class="check-list"></div>
+          </fieldset>
+          <fieldset id="filter-gender" data-group="gender">
+            <legend>性别</legend>
+            <div class="check-list"></div>
+          </fieldset>
+          <fieldset id="filter-exam" data-group="exam">
+            <legend>考试场次</legend>
+            <div class="check-list"></div>
+          </fieldset>
+          <fieldset id="filter-kp" data-group="kp">
+            <legend>知识点</legend>
+            <div class="check-list"></div>
+          </fieldset>
+        </div>
+        <p id="filter-summary" class="muted filter-summary">当前筛选：全部</p>
+      </section>
+
+      <section class="kpi-row" aria-label="核心指标">
+        <article class="card kpi-card" data-testid="kpi-students">
+          <p class="kpi-label">人数（有成绩）</p>
+          <p class="kpi-value" id="kpi-students">—</p>
+          <p class="kpi-note" id="kpi-students-note">—</p>
+        </article>
+        <article class="card kpi-card" data-testid="kpi-mean">
+          <p class="kpi-label">平均分</p>
+          <p class="kpi-value" id="kpi-mean">—</p>
+          <p class="kpi-note" id="kpi-mean-note">—</p>
+        </article>
+        <article class="card kpi-card" data-testid="kpi-pass">
+          <p class="kpi-label">及格率（≥ 90 分）</p>
+          <p class="kpi-value" id="kpi-pass">—</p>
+          <p class="kpi-note" id="kpi-pass-note">—</p>
+        </article>
+        <article class="card kpi-card" data-testid="kpi-excellent">
+          <p class="kpi-label">优秀率（≥ 120 分）</p>
+          <p class="kpi-value" id="kpi-excellent">—</p>
+          <p class="kpi-note" id="kpi-excellent-note">—</p>
+        </article>
+        <article class="card kpi-card" data-testid="kpi-delta">
+          <p class="kpi-label">环比变化</p>
+          <p class="kpi-value" id="kpi-delta">—</p>
+          <p class="kpi-note" id="kpi-delta-note">—</p>
+        </article>
+      </section>
+
+      <section class="chart-grid" aria-label="图表区">
+        <article class="card chart-card">
+          <div class="section-head">
+            <h2>分数分布</h2>
+            <label class="inline-field">分箱
+              <select id="hist-bins" aria-label="直方图分箱数">
+                <option value="5">5 箱（30 分/箱）</option>
+                <option value="10" selected>10 箱（15 分/箱）</option>
+                <option value="15">15 箱（10 分/箱）</option>
+              </select>
+            </label>
+          </div>
+          <div id="hist-chart" class="chart" data-testid="hist-chart"></div>
+        </article>
+        <article class="card chart-card">
+          <div class="section-head"><h2>分班箱线图</h2></div>
+          <div id="box-chart" class="chart" data-testid="box-chart"></div>
+        </article>
+        <article class="card chart-card wide">
+          <div class="section-head"><h2>历次考试均分趋势</h2></div>
+          <div id="line-chart" class="chart" data-testid="trend-chart"></div>
+        </article>
+        <article class="card chart-card">
+          <div class="section-head"><h2>三能力维度</h2></div>
+          <div id="radar-chart" class="chart" data-testid="radar-chart"></div>
+        </article>
+        <article class="card chart-card wide">
+          <div class="section-head"><h2>班级 × 知识点 均分热力图</h2></div>
+          <div id="heatmap-chart" class="chart" data-testid="heatmap-chart"></div>
+        </article>
+        <article class="card chart-card">
+          <div class="section-head"><h2>班级等级分布</h2></div>
+          <div id="grade-chart" class="chart" data-testid="grade-chart"></div>
+        </article>
+      </section>
+
+      <section class="insight-grid" aria-label="自动洞察">
+        <article class="card insight-card">
+          <h2>进步 TOP 5</h2>
+          <ol id="insight-progress" class="insight-list" data-testid="insight-progress"></ol>
+        </article>
+        <article class="card insight-card">
+          <h2>退步 TOP 5</h2>
+          <ol id="insight-regress" class="insight-list" data-testid="insight-regress"></ol>
+        </article>
+        <article class="card insight-card">
+          <h2>预警名单（低于全体个人均分 − 1.5σ）</h2>
+          <p id="sigma-meta" class="muted sigma-meta"></p>
+          <ol id="insight-sigma" class="insight-list" data-testid="insight-sigma"></ol>
+        </article>
+      </section>
+
+      <section class="card table-card" aria-labelledby="table-title">
+        <div class="section-head wrap">
+          <h2 id="table-title">成绩明细</h2>
+          <div class="table-controls">
+            <label class="inline-field">搜索姓名/学号
+              <input id="table-search" type="search" placeholder="如：王梓涵 或 G1-01" autocomplete="off">
+            </label>
+            <label class="inline-field">排序
+              <select id="sort-select" aria-label="明细表排序">
+                <option value="student_id:asc" selected>学号 ↑（同学号按场次）</option>
+                <option value="student_id:desc">学号 ↓</option>
+                <option value="score:desc">分数 ↓（缺考置底）</option>
+                <option value="score:asc">分数 ↑（缺考置底）</option>
+                <option value="name:asc">姓名 A→Z</option>
+                <option value="name:desc">姓名 Z→A</option>
+              </select>
+            </label>
+            <button id="btn-export-png" type="button" class="btn primary">导出视图 PNG（1440×900）</button>
+            <button id="btn-export-csv" type="button" class="btn">导出筛选 CSV</button>
+          </div>
+        </div>
+        <div class="table-wrap" role="region" aria-label="成绩明细表，可横向滚动" tabindex="0">
+          <table id="detail-table">
+            <thead>
+              <tr>
+                <th scope="col">学号</th><th scope="col">姓名</th><th scope="col">班级</th><th scope="col">性别</th>
+                <th scope="col">考试</th><th scope="col">知识点</th><th scope="col">总分</th>
+                <th scope="col">概念</th><th scope="col">逻辑</th><th scope="col">应用</th><th scope="col">等级</th>
+              </tr>
+            </thead>
+            <tbody id="detail-tbody"></tbody>
+          </table>
+        </div>
+        <div class="pager">
+          <button id="page-prev" type="button" class="btn small" disabled>上一页</button>
+          <span id="page-info" class="muted" aria-live="polite">—</span>
+          <button id="page-next" type="button" class="btn small">下一页</button>
+        </div>
+        <p id="ledger-note" class="muted ledger-note">—</p>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>暮课 · 学情看板 —— 教育成绩 · Visual Coding 数据看板 · 专家题参考成品 · 零第三方依赖 · 数据为合成示例（种子 10965） · 2026-12-28</p>
+    </footer>
+  </div>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <script src="data/students_scores.js"></script>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

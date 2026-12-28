@@ -1,0 +1,31 @@
+﻿requirement_id,requirement,rubric,verify,evidence
+R1,运行形态：纯静态前端；零外部网络请求/零CDN/零第三方运行时依赖；静态服务器可打开；控制台无报错,Q5 F12 V1,e2e.spec.mjs; export.mjs; metrics.mjs,02_参考成品/index.html; 02_参考成品/src; report.json
+R2,数据读取与清洗：读取 1090 行；有效 1080；非法 10 行；缺考 36；兼容 BOM/CRLF,F1 Q1,metrics.mjs; unit.test.mjs,01_输入素材/data/students_scores.csv; 01_输入素材/data/expected_metrics.json
+R3,清洗台账：行号+原因示例（第60/193/315行等）,F1 V2,metrics.mjs; unit.test.mjs; e2e.spec.mjs,verify/screenshots/shot_01_default.png
+R4,顶部状态条：有效 1080 条 · 清理非法 10 行 · 缺考 36 条（不随筛选变）,F1 V1,e2e.spec.mjs,verify/screenshots/shot_01_default.png
+R5,四维筛选（班级/性别/场次/知识点多选取交集；清空筛选）,F2 Q1,e2e.spec.mjs; metrics.mjs,verify/report.json
+R6,筛选摘要（按 班级→性别→考试→知识点 顺序；空为“全部”）,F2,e2e.spec.mjs,verify/screenshots/shot_02_filter_c3fex.png
+R7,五张 KPI 卡（人数/平均分/及格率/优秀率/环比；空为—）,F3 Q1,e2e.spec.mjs; metrics.mjs,verify/screenshots/shot_01_default.png
+R8,KPI 副注（有效成绩/缺考/中位数/标准差/阈值人数/环比场次）,F3,e2e.spec.mjs; metrics.mjs,verify/screenshots/shot_01_default.png
+R9,分数分布直方图（10 箱默认；5/10/15 可切；150 归末箱）,F4 V3,e2e.spec.mjs T8; unit.test.mjs,verify/report.json
+R10,分班箱线图（Q1/中位数/Q3/IQR 须线/离群点；0–150）,F5 V3,e2e.spec.mjs T2/T3/T4,02_参考成品/src/charts/boxplot.js
+R11,历次考试均分趋势（未开考场次断开不设 0 分）,F6 V3,e2e.spec.mjs T2/T4; metrics.mjs,verify/screenshots/shot_02_filter_c3fex.png
+R12,三能力雷达（概念/逻辑/应用；0–100）,F5 V3,e2e.spec.mjs T2/T4; metrics.mjs,02_参考成品/src/charts/radar.js
+R13,班级×知识点热力图（18格；均分+样本数；无数据）,F7 V3,metrics.mjs; e2e.spec.mjs,01_输入素材/data/expected_metrics.json
+R14,班级等级分布堆叠条（A≥135 B120-134 C90-119 D<90；缺考不计）,F7 V3,metrics.mjs; e2e.spec.mjs,01_输入素材/data/expected_metrics.json
+R15,进步/退步 TOP5（有效≥2场；首末场差；并列学号升序）,F8,metrics.mjs,verify/screenshots/shot_01_default.png
+R16,预警名单（个人均分 < 全体个人均分均值 − 1.5σ；按均分升序）,F8,metrics.mjs,01_输入素材/data/expected_metrics.json
+R17,明细表 11 列（缺考显示“缺考”；默认学号升序同场次升序）,F9,e2e.spec.mjs T7,verify/screenshots/shot_01_default.png
+R18,明细排序（学号升/降；总分升/降；姓名升/降；缺考置底）,F10,e2e.spec.mjs T7,verify/screenshots/shot_04_sort_score_desc.png
+R19,明细搜索（姓名/学号子串忽略大小写；重名学号区分）,F10,e2e.spec.mjs T7,verify/screenshots/shot_04_sort_score_desc.png
+R20,明细分页（20/页；第x/y页·共n条；按钮禁用；变更回第1页）,F9,e2e.spec.mjs T7,verify/screenshots/shot_01_default.png
+R21,悬浮提示/键盘聚焦 tooltip（图元含名称与数值；Esc 关闭；aria-label）,V5,e2e.spec.mjs T9,verify/golden/g5_tooltip_focus_1440x900.png
+R22,导出 CSV（当前筛选+搜索+排序全行；BOM；固定12列；RFC4180；可回读）,F11 Q4,export.mjs; e2e.spec.mjs T10,verify/export_report.json
+R23,导出 PNG（Canvas2D 绘制 1440×900 看板摘要；时间戳文件名）,F11 Q4,export.mjs; e2e.spec.mjs T10,verify/export_report.json
+R24,空态（KPI—；六图“没有符合条件的数据”；洞察与表格空态；无 NaN）,V6 F12,e2e.spec.mjs T5/T6,verify/screenshots/shot_03_empty.png
+R25,响应式（1440 三列/≤1180 两列/≤760 单列；375 无页面横滚；表与图容器内横滚）,V4 Q3,e2e.spec.mjs T11; visual-diff.mjs,verify/screenshots/shot_05_mobile_375.png
+R26,视觉与可访问性（深蓝页头白卡浅底；对比≥4.5:1；focus-visible；reduced-motion；打印样式）,V1 V2 V5,visual-diff.mjs; e2e.spec.mjs T9/T11,01_输入素材/design/tokens.json
+R27,性能与稳定性（load 后 1s 内完成首屏；无报错；20 行/页）,Q6,unit.test.mjs; e2e.spec.mjs,EVIDENCE.md
+R28,数据口径可追溯（页面/文档/expected_metrics.json 一致；6 个筛选组合）,Q1,metrics.mjs; unit.test.mjs,01_输入素材/data/expected_metrics.json
+R29,标题与标识（title/页头/根节点 data-scene/data-type/data-difficulty/页脚）,V1,e2e.spec.mjs T1,verify/screenshots/shot_01_default.png
+R30,版权与合规（合成数据声明；无真实隐私；原创；MIT+训练评测改写授权）,AC4 AC5 Q5,uniqueness.mjs; check-hashes.mjs,LICENSE.txt; 素材清单.csv

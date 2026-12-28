@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "generated_at": "2026-12-28T10:45:42.030Z",
+  "results": {
+    "csvAll": {
+      "file": "verify/output/exported_all.csv",
+      "filename": "暮课_学情看板_筛选结果_20261228-184540.csv",
+      "bytes": 82734,
+      "lines": 1081,
+      "bom": true,
+      "columns": [
+        "student_id",
+        "name",
+        "class_name",
+        "gender",
+        "exam_seq",
+        "exam_name",
+        "knowledge_point",
+        "score",
+        "concept",
+        "logic",
+        "apply",
+        "absent"
+      ],
+      "readback": {
+        "total": 1080,
+        "valid": 1080,
+        "invalid": 0,
+        "absent": 36
+      }
+    },
+    "csvFiltered": {
+      "file": "verify/output/exported_c3fex.csv",
+      "filename": "暮课_学情看板_筛选结果_20261228-184541.csv",
+      "bytes": 950,
+      "lines": 12,
+      "filter": "班级=高二(3)班；性别=女；考试=期末考试；知识点=概率统计"
+    },
+    "png": {
+      "file": "verify/output/exported_view_1440x900.png",
+      "filename": "暮课_学情看板_1440x900_20261228-184541.png",
+      "bytes": 180246,
+      "width": 1440,
+      "height": 900,
+      "nonBackgroundRatio": 0.806,
+      "blueRatio": 0.0781
+    },
+    "consoleErrors": [],
+    "pageErrors": []
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "generated_at": "2026-12-28",
+  "seed": 10965,
+  "parse_stats": {
+    "total": 1090,
+    "valid": 1080,
+    "invalid": 10,
+    "absent": 36
+  },
+  "columns": [
+    "student_id",
+    "name",
+    "class_name",
+    "gender",
+    "exam_seq",
+    "exam_name",
+    "knowledge_point",
+    "score",
+    "concept",
+    "logic",
+    "apply",
+    "absent"
+  ],
+  "combos": {
+    "all": {
+      "filter": {},
+      "records": 1080,
+      "absent": 36,
+      "scored": 1044,
+      "students": 179,
+      "mean": 118.20977011494253,
+      "median": 120,
+      "std": 18.87723522972416,
+      "passRate": 0.9272030651340997,
+      "excellentRate": 0.5191570881226054,
+      "passCount": 968,
+      "excellentCount": 542,
+      "delta": 3.47126436781609,
+      "prev_exam": "期末考试",
+      "last_exam": "模拟考",
+      "gaps": [],
+      "display": {
+        "students": "179",
+        "mean": "118.2",
+        "pass": "92.7%",
+        "excellent": "51.9%",
+        "delta": "+3.5 分",
+        "median": "120.0",
+        "std": "18.9",
+        "absent": "36",
+        "scored": "1044"
+      },
+      "trend": [
+        {
+          "exam_seq": 1,
+          "mean": 110.08045977011494,
+          "count": 174
+        },
+        {
+          "exam_seq": 2,
+          "mean": 113.58620689655173,
+          "count": 174
+        },
+        {
+          "exam_seq": 3,
+          "mean": 116.7816091954023,
+          "count": 174
+        },
+        {
+          "exam_seq": 4,
+          "mean": 119.82183908045977,
+          "count": 174
+        },
+        {
+          "exam_seq": 5,
+          "mean": 122.75862068965517,
+          "count": 174
+        },
+        {
+          "exam_seq": 6,
+          "mean": 126.22988505747126,
+          "count": 174
+        }
+      ],
+      "insights": {
+        "movers": {
+          "progress": [
+            {
+              "student_id": "G1-02",
+              "name": "吕晨曦",
+              "class_name": "高二(1)班",
+              "first_exam": 1,
+              "last_exam": 6,
+              "first_score": 0,
+              "last_score": 96,
+              "delta": 96
+            },
+            {
+              "student_id": "G3-37",
+              "name": "李遇安",
+              "class_name": "高二(3)班",
+              "first_exam": 1,
+              "last_exam": 6,
+              "first_score": 112,
+              "last_score": 150,
+              "delta": 38
+            },
+            {
+              "student_id": "G3-28",
+              "name": "唐思远",
+              "class_name": "高二(3)班",
+              "first_exam": 1,
+              "last_exam": 6,
+              "first_score": 109,
+              "last_score": 146,
+              "delta": 37
+            },
+            {
+              "student_id": "G2-27",
+              "name": "赵宇航",
+              "class_name": "高二(2)班",
+              "first_exam": 1,
+              "last_exam": 6,
+              "first_score": 95,
+              "last_score": 131,
+              "delta": 36
+            },
+            {
+              "student_id": "G2-38",
+              "name": "许若曦",
+              "class_name": "高二(2)班",
+              "first_exam": 1,
+              "last_exam": 6,
+              "first_score": 111,
+              "last_score": 147,
+              "delta": 36
+            }
+          ],
+          "regress": [
+            {
+              "student_id": "G1-01",
+              "name": "郭嘉树",
+              "class_name": "高二(1)班",
+              "first_exam": 1,
+              "last_exam": 6,
+              "first_score": 150,
+              "last_score": 125,
+              "delta": -25
+            },
+            {
+              "student_id": "G1-49",
+              "name": "董晨曦",
+              "class_name": "高二(1)班",
+              "first_exam": 1,
+              "last_exam": 6,
+              "first_score": 101,
+              "last_score": 84,
+              "delta": -17
+            },
+            {
+              "student_id": "G2-04",
+              "name": "何致远",
+              "class_name": "高二(2)班",
+              "first_exam": 1,
+              "last_exam": 6,
+              "first_score": 123,
+              "last_score": 111,
+              "delta": -12
+            },
+            {
+              "student_id": "G1-13",
+              "name": "朱望舒",
+              "class_name": "高二(1)班",
+              "first_exam": 1,
+              "last_exam": 6,
+              "first_score": 125,
+              "last_score": 118,
+              "delta": -7
+            },
+            {
+              "student_id": "G3-43",
+              "name": "宋欣怡",
+              "class_name": "高二(3)班",
+              "first_exam": 1,
+              "last_exam": 6,
+              "first_score": 137,
+              "last_score": 130,
+              "delta": -7
+            }
+          ]
+        },
+        "sigma": {
+          "overallMean": 118.19906890130353,
+          "std": 17.2558765000467,
+          "threshold": 92.31525415123349,
+          "list": [
+            {
+              "student_id": "G2-21",
+              "name": "肖书瑶",
+              "class_name": "高二(2)班",
+              "n": 6,
+              "mean": 68.16666666666667,
+              "z": -2.8994413720161627
+            },
+            {
+              "student_id": "G3-58",
+              "name": "阿卜杜热合曼·买买提艾力·努尔兰别克",
+              "class_name": "高二(3)班",
+              "n": 5,
+              "mean": 71.2,
+              "z": -2.723655845657932
+            },
+            {
+              "student_id": "G1-02",
+              "name": "吕晨曦",
+              "class_name": "高二(1)班",
+              "n": 6,
+              "mean": 71.83333333333333,
+              "z": -2.6869533731215984
+            },
+            {
+              "student_id": "G3-41",
+              "name": "罗一诺",
+              "class_name": "高二(3)班",
+              "n": 6,
+              "mean": 72.83333333333333,
+              "z": -2.6290021006958084
+            },
+            {
+              "student_id": "G2-22",
+              "name": "曾宇航",
+              "class_name": "高二(2)班",
+              "n": 6,
+              "mean": 77.33333333333333,
+              "z": -2.368221374779752
+            },
+            {
+              "student_id": "G2-24",
+              "name": "于明轩",
+              "class_name": "高二(2)班",
+              "n": 6,
+              "mean": 79.33333333333333,
+              "z": -2.252318829928171
+            },
+            {
+              "student_id": "G2-50",
+              "name": "马泽宇",
+              "class_name": "高二(2)班",
+              "n": 6,
+              "mean": 81,
+              "z": -2.1557333758851867
+            },
+            {
+              "student_id": "G1-30",
+              "name": "李一诺",
+              "class_name": "高二(1)班",
+              "n": 6,
+              "mean": 83,
+              "z": -2.039830831033606
+            },
+            {
+              "student_id": "G2-58",
+              "name": "魏一诺",
+              "class_name": "高二(2)班",
+              "n": 6,
+              "mean": 84.5,
+              "z": -1.9529039223949205
+            },
+            {
+              "student_id": "G3-03",
+              "name": "林嘉言",
+              "class_name": "高二(3)班",
+              "n": 6,
+              "mean": 87.5,
+              "z": -1.7790501051175496
+            },
+            {
+              "student_id": "G2-53",
+              "name": "林睿泽",
+              "class_name": "高二(2)班",
+              "n": 6,
+              "mean": 91,
+              "z": -1.5762206516272832
+            },
+            {
+              "student_id": "G1-21",
+              "name": "袁沐阳",
+              "class_name": "高二(1)班",
+              "n": 6,
+              "mean": 91.33333333333333,
+              "z": -1.5569035608186867
+            },
+            {
+              "student_id": "G1-23",
+              "name": "王梓涵",
+              "class_name": "高二(1)班",
+              "n": 6,
+              "mean": 92,
+              "z": -1.518269379201493
+            }
+          ]
+        }
+      }
+    },
+    "c1_mid": {
+      "filter": {
+        "class": [
+          "高二(1)班"
+        ],
+        "exam": [
+          "期中考试"
+        ]
+      },
+      "records": 60,
+      "absent": 2,
+      "scored": 58,
+      "students": 58,
+      "mean": 112.87931034482759,
+      "median": 115,
+      "std": 17.12808055141266,
+      "passRate": 0.9137931034482759,
+      "excellentRate": 0.3620689655172414,
+      "passCount": 53,
+      "excellentCount": 21,
+      "delta": null,
+      "prev_exam": null,
+      "last_exam": "期中考试",
+      "gaps": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "display": {
+        "students": "58",
+        "mean": "112.9",
+        "pass": "91.4%",
+        "excellent": "36.2%",
+        "delta": "—",
+        "median": "115.0",
+        "std": "17.1",
+        "absent": "2",
+        "scored": "58"
+      }
+    },
+    "c1_mid_func": {
+      "filter": {
+        "class": [
+          "高二(1)班"
+        ],
+        "exam": [
+          "期中考试"
+        ],
+        "kp": [
+          "函数与导数"
+        ]
+      },
+      "records": 22,
+      "absent": 1,
+      "scored": 21,
+      "students": 21,
+      "mean": 118.28571428571429,
+      "median": 119,
+      "std": 16.577523509688827,
+      "passRate": 0.9523809523809523,
+      "excellentRate": 0.47619047619047616,
+      "passCount": 20,
+      "excellentCount": 10,
+      "delta": null,
+      "prev_exam": null,
+      "last_exam": "期中考试",
+      "gaps": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "display": {
+        "students": "21",
+        "mean": "118.3",
+        "pass": "95.2%",
+        "excellent": "47.6%",
+        "delta": "—",
+        "median": "119.0",
+        "std": "16.6",
+        "absent": "1",
+        "scored": "21"
+      }
+    },
+    "c3_f_ex": {
+      "filter": {
+        "class": [
+          "高二(3)班"
+        ],
+        "gender": [
+          "女"
+        ],
+        "exam": [
+          "期末考试"
+        ],
+        "kp": [
+          "概率统计"
+        ]
+      },
+      "records": 11,
+      "absent": 0,
+      "scored": 11,
+      "students": 11,
+      "mean": 131.27272727272728,
+      "median": 135,
+      "std": 15.799309536121564,
+      "passRate": 1,
+      "excellentRate": 0.8181818181818182,
+      "passCount": 11,
+      "excellentCount": 9,
+      "delta": null,
+      "prev_exam": null,
+      "last_exam": "期末考试",
+      "gaps": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "display": {
+        "students": "11",
+        "mean": "131.3",
+        "pass": "100.0%",
+        "excellent": "81.8%",
+        "delta": "—",
+        "median": "135.0",
+        "std": "15.8",
+        "absent": "0",
+        "scored": "11"
+      }
+    },
+    "c2_exam": {
+      "filter": {
+        "class": [
+          "高二(2)班"
+        ],
+        "exam": [
+          "期末考试",
+          "模拟考"
+        ]
+      },
+      "records": 120,
+      "absent": 4,
+      "scored": 116,
+      "students": 59,
+      "mean": 122.12931034482759,
+      "median": 125.5,
+      "std": 18.876960962305713,
+      "passRate": 0.9310344827586207,
+      "excellentRate": 0.6206896551724138,
+      "passCount": 108,
+      "excellentCount": 72,
+      "delta": 3.1896551724137936,
+      "prev_exam": "期末考试",
+      "last_exam": "模拟考",
+      "gaps": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "display": {
+        "students": "59",
+        "mean": "122.1",
+        "pass": "93.1%",
+        "excellent": "62.1%",
+        "delta": "+3.2 分",
+        "median": "125.5",
+        "std": "18.9",
+        "absent": "4",
+        "scored": "116"
+      }
+    },
+    "empty_combo": {
+      "filter": {
+        "class": [
+          "高二(3)班"
+        ],
+        "gender": [
+          "男"
+        ],
+        "exam": [
+          "第一次月考"
+        ],
+        "kp": [
+          "概率统计"
+        ]
+      },
+      "records": 0,
+      "absent": 0,
+      "scored": 0,
+      "students": 0,
+      "mean": null,
+      "median": null,
+      "std": null,
+      "passRate": null,
+      "excellentRate": null,
+      "passCount": 0,
+      "excellentCount": 0,
+      "delta": null,
+      "prev_exam": null,
+      "last_exam": null,
+      "gaps": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "display": {
+        "students": "0",
+        "mean": "—",
+        "pass": "—",
+        "excellent": "—",
+        "delta": "—",
+        "median": "—",
+        "std": "—",
+        "absent": "0",
+        "scored": "0"
+      }
+    }
+  }
+}

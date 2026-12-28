@@ -1,0 +1,118 @@
+{
+  "ok": true,
+  "generated_at": "2026-12-28T10:45:37.894Z",
+  "threshold": 0.005,
+  "browser": "chromium (Playwright headless, DPR 1)",
+  "scenes": 6,
+  "worst_ratio": 0,
+  "results": [
+    {
+      "name": "g1_default_1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "ok": true,
+      "w": 1440,
+      "h": 900,
+      "pixels": 1296000,
+      "diffPixels": 0,
+      "ratio": 0,
+      "maxDelta": 0,
+      "meanAbsPerPixel": 0,
+      "threshold": 0.005,
+      "goldenBytes": 173597,
+      "currentBytes": 173597
+    },
+    {
+      "name": "g2_filter_c3fex_1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "ok": true,
+      "w": 1440,
+      "h": 900,
+      "pixels": 1296000,
+      "diffPixels": 0,
+      "ratio": 0,
+      "maxDelta": 0,
+      "meanAbsPerPixel": 0,
+      "threshold": 0.005,
+      "goldenBytes": 170946,
+      "currentBytes": 170946
+    },
+    {
+      "name": "g3_empty_1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "ok": true,
+      "w": 1440,
+      "h": 900,
+      "pixels": 1296000,
+      "diffPixels": 0,
+      "ratio": 0,
+      "maxDelta": 0,
+      "meanAbsPerPixel": 0,
+      "threshold": 0.005,
+      "goldenBytes": 147993,
+      "currentBytes": 147993
+    },
+    {
+      "name": "g4_sort_score_desc_1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "ok": true,
+      "w": 1440,
+      "h": 900,
+      "pixels": 1296000,
+      "diffPixels": 0,
+      "ratio": 0,
+      "maxDelta": 0,
+      "meanAbsPerPixel": 0,
+      "threshold": 0.005,
+      "goldenBytes": 114212,
+      "currentBytes": 114212
+    },
+    {
+      "name": "g5_tooltip_focus_1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "ok": true,
+      "w": 1440,
+      "h": 900,
+      "pixels": 1296000,
+      "diffPixels": 0,
+      "ratio": 0,
+      "maxDelta": 0,
+      "meanAbsPerPixel": 0,
+      "threshold": 0.005,
+      "goldenBytes": 176393,
+      "currentBytes": 176393
+    },
+    {
+      "name": "g6_mobile_375x812",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "ok": true,
+      "w": 375,
+      "h": 812,
+      "pixels": 304500,
+      "diffPixels": 0,
+      "ratio": 0,
+      "maxDelta": 0,
+      "meanAbsPerPixel": 0,
+      "threshold": 0.005,
+      "goldenBytes": 83285,
+      "currentBytes": 83285
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+ "name": "暮课 · 学情看板 —— 教育成绩看板 · Visual Coding · 专家题包",
+ "problem_id": 10965,
+ "repo_slug": "ch_10965_pkg",
+ "version": "1.0",
+ "generated_at": "2026-12-28T18:45:20",
+ "data_seed": 10965,
+ "scene": "教育成绩",
+ "type": "数据看板",
+ "difficulty": "专家",
+ "structure": [
+  "00_需求.md",
+  "01_输入素材/",
+  "02_参考成品/",
+  "03_验收材料/"
+ ],
+ "deliverable_parts": {
+  "1_original_requirement": "00_需求.md",
+  "2_input_materials": "01_输入素材/",
+  "3_reference_product": "02_参考成品/",
+  "4_acceptance_rubric": "03_验收材料/rubric.md"
+ },
+ "files_count": 62,
+ "total_bytes": 1693540,
+ "verification": {
+  "command": "cd 03_验收材料 && npm ci && npx playwright install chromium && node verify/run-all.mjs",
+  "runner": "03_验收材料/verify/run-all.mjs",
+  "report": "03_验收材料/verify/report.json"
+ },
+ "uniqueness": {
+  "snapshot": "03_验收材料/data/board-snapshot.json",
+  "comparison": "03_验收材料/data/board-comparison.csv",
+  "script": "03_验收材料/verify/uniqueness.mjs",
+  "same_scene_same_type_other_difficulties": [
+   "10932 (medium)",
+   "10950 (hard)"
+  ]
+ },
+ "files": [
+  {
+   "path": "00_需求.md",
+   "kind": "00_requirement",
+   "kind_desc": "原始需求文档",
+   "name": "00_需求.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 13421,
+   "sha256": "ff012b4b65b07e6d802ba1e6f858a1dd458d01bcbb7022bc8c50e0d1ad763a83"
+  },
+  {
+   "path": "01_输入素材/data/build_embed.py",
+   "kind": "01_input_data",
+   "kind_desc": "输入素材·数据与生成器",
+   "name": "build_embed.py",
+   "source": "原创（合成数据 seed 10965）",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 971,
+   "sha256": "8e3a010c7e44ff46b817ce428e8e8474797f2a72ef9e427c62d326a179d5fdf9"
+  },
+  {
+   "path": "01_输入素材/data/expected_metrics.json",
+   "kind": "01_input_data",
+   "kind_desc": "输入素材·数据与生成器",
+   "name": "expected_metrics.json",
+   "source": "原创（合成数据 seed 10965）",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 12808,
+   "sha256": "0355c3a4f7cfe77a8d9f5857813f3665cfe552d6d520b9d4a9d0e106c7aa14d3"
+  },
+  {
+   "path": "01_输入素材/data/gen_data.py",
+   "kind": "01_input_data",
+   "kind_desc": "输入素材·数据与生成器",
+   "name": "gen_data.py",
+   "source": "原创（合成数据 seed 10965）",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 7546,
+   "sha256": "72600ed07c26b255b9362c17a1d65d728ec407f46822c6274d8172859b895c24"
+  },
+  {
+   "path": "01_输入素材/data/seed_design.md",
+   "kind": "01_input_data",
+   "kind_desc": "输入素材·数据与生成器",
+   "name": "seed_design.md",
+   "source": "原创（合成数据 seed 10965）",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 4874,
+   "sha256": "c5cbd579e0dbd3c6fb8b1d884f7365ac528a32dae58f1f54d2f7e57ac42e13b3"
+  },
+  {
+   "path": "01_输入素材/data/students_scores.csv",
+   "kind": "01_input_data",
+   "kind_desc": "输入素材·数据与生成器",
+   "name": "students_scores.csv",
+   "source": "原创（合成数据 seed 10965）",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 83491,
+   "sha256": "12de53554b9c6b46a9aec41523e4bee6f47c3aff1a9b7d2678c9422237ed5a2e"
+  },
+  {
+   "path": "01_输入素材/design/tokens.json",
+   "kind": "01_input_design",
+   "kind_desc": "输入素材·设计 token",
+   "name": "tokens.json",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 1845,
+   "sha256": "9a706ecad77f9153e0f8f0aa76a0ea801862414f207dfd5149d069446c30a835"
+  },
+  {
+   "path": "01_输入素材/docs/数据字典与统计口径.md",
+   "kind": "01_input_doc",
+   "kind_desc": "输入素材·数据字典与口径",
+   "name": "数据字典与统计口径.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 5944,
+   "sha256": "a4141885f1a093d31ee826dc1ede4e247b5689d9289df68b9425ae5fcec982fb"
+  },
+  {
+   "path": "01_输入素材/skeleton/README.md",
+   "kind": "01_input_skeleton",
+   "kind_desc": "输入素材·起始工程空壳",
+   "name": "README.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 1532,
+   "sha256": "d51ece4ba78e8ac95cb88d165170dea3ae1bb1cb8ca487e9d26611ea35aeca08"
+  },
+  {
+   "path": "01_输入素材/skeleton/data/students_scores.js",
+   "kind": "01_input_skeleton",
+   "kind_desc": "输入素材·起始工程空壳",
+   "name": "students_scores.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 84715,
+   "sha256": "02bc334b4da98c241f73028d07a5cc16d4937da2994ce472ce86a931a45f41b6"
+  },
+  {
+   "path": "01_输入素材/skeleton/index.html",
+   "kind": "01_input_skeleton",
+   "kind_desc": "输入素材·起始工程空壳",
+   "name": "index.html",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 1917,
+   "sha256": "9e4471607645e8e3b5ad10050e1fe35cdd8f042ccb54e8d2e356158e1d166d2d"
+  },
+  {
+   "path": "01_输入素材/skeleton/src/app.js",
+   "kind": "01_input_skeleton",
+   "kind_desc": "输入素材·起始工程空壳",
+   "name": "app.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 1577,
+   "sha256": "8ceab8b6c2665bccde3ec3aa2602567d7ad583d5c83c0b0ae666a9b1f165ee9f"
+  },
+  {
+   "path": "01_输入素材/skeleton/src/stats.js",
+   "kind": "01_input_skeleton",
+   "kind_desc": "输入素材·起始工程空壳",
+   "name": "stats.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 4657,
+   "sha256": "01b524452be8b6b45166093e0f486974600628e1e584e6ca8c23babb311901c6"
+  },
+  {
+   "path": "01_输入素材/skeleton/styles.css",
+   "kind": "01_input_skeleton",
+   "kind_desc": "输入素材·起始工程空壳",
+   "name": "styles.css",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 1279,
+   "sha256": "3f151733f698294cd195160667b88efeec5229270a2910f3ba3c2c9ca13b7818"
+  },
+  {
+   "path": "01_输入素材/storyboard/storyboard.md",
+   "kind": "01_input_storyboard",
+   "kind_desc": "输入素材·storyboard/分镜",
+   "name": "storyboard.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 6253,
+   "sha256": "d3bdeea79468a3b98fed9b8baa17b7733a7945f5d26dc3a40cd2549c403e83c5"
+  },
+  {
+   "path": "01_输入素材/wireframes/wireframe_desktop_1440.svg",
+   "kind": "01_input_wireframe",
+   "kind_desc": "输入素材·线框图",
+   "name": "wireframe_desktop_1440.svg",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 7858,
+   "sha256": "08f44d871ef9f103a5b656b2730f8df14671ad265a1bb02e733da809f59862d8"
+  },
+  {
+   "path": "01_输入素材/wireframes/wireframe_mobile_375.svg",
+   "kind": "01_input_wireframe",
+   "kind_desc": "输入素材·线框图",
+   "name": "wireframe_mobile_375.svg",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 2944,
+   "sha256": "765748850cec00be2062986250967abdb3be2f4affe7fd89d4bf0b2deac1aeab"
+  },
+  {
+   "path": "02_参考成品/AI开发轨迹.md",
+   "kind": "02_ref_doc",
+   "kind_desc": "参考成品·文档",
+   "name": "AI开发轨迹.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 4411,
+   "sha256": "ee06efbbd927f1bf511756ea6f787470c0008ac8f141e2e46259a4f797b9b30d"
+  },
+  {
+   "path": "02_参考成品/DESIGN.md",
+   "kind": "02_ref_doc",
+   "kind_desc": "参考成品·文档",
+   "name": "DESIGN.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 7303,
+   "sha256": "68ddadac46413d81d8301f92ac3a5e8563fff25e50b3ec3e16a433988b9259fe"
+  },
+  {
+   "path": "02_参考成品/README.md",
+   "kind": "02_ref_doc",
+   "kind_desc": "参考成品·文档",
+   "name": "README.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 4831,
+   "sha256": "4874596ff9c8b43e71a1cac4dd2d7e1d4045520f75a34e399fc91c57999ba54f"
+  },
+  {
+   "path": "02_参考成品/data/students_scores.js",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "students_scores.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 84715,
+   "sha256": "02bc334b4da98c241f73028d07a5cc16d4937da2994ce472ce86a931a45f41b6"
+  },
+  {
+   "path": "02_参考成品/index.html",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "index.html",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 8863,
+   "sha256": "232a8373f5fb26538111ae3f1f85848f3bda19a274e4e024931625b17f0e0989"
+  },
+  {
+   "path": "02_参考成品/src/app.js",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "app.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 27352,
+   "sha256": "bb8165a057533f81de2f62636459615d8d190b60cd9803612891bff2c33d37d5"
+  },
+  {
+   "path": "02_参考成品/src/charts/boxplot.js",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "boxplot.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 3442,
+   "sha256": "be18a4dedc0043b52e73650a978418d9314f65e87b993069aac043edf459dfca"
+  },
+  {
+   "path": "02_参考成品/src/charts/chart-helpers.js",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "chart-helpers.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 2608,
+   "sha256": "683e65bafe14a10a109fe1fe61314c216365e1e3095a9af67217d928b41792f0"
+  },
+  {
+   "path": "02_参考成品/src/charts/heatmap.js",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "heatmap.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 3197,
+   "sha256": "59055f9cc817fb939f7bf9b7ddc9de99ad9ec9a6f1fc017be57729390470c3af"
+  },
+  {
+   "path": "02_参考成品/src/charts/histogram.js",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "histogram.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 2915,
+   "sha256": "eafa28e02a14342ec30e4b4d9330190d4cef24e434a5095b375f1b7632b2ed67"
+  },
+  {
+   "path": "02_参考成品/src/charts/line.js",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "line.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 4217,
+   "sha256": "8c8c59adfa68b0e3148d55198622822d50ad2063596c02f35501a9e65833a175"
+  },
+  {
+   "path": "02_参考成品/src/charts/radar.js",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "radar.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 3058,
+   "sha256": "b7cdfde1559aa14d4174d525eb9ac799abd5515b30522adfa277b07e79a7b2c1"
+  },
+  {
+   "path": "02_参考成品/src/charts/stackbar.js",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "stackbar.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 2866,
+   "sha256": "83c391ac45448d5bc54f9682205400de54e938a69eb4ad6784e8c8bc08366a7a"
+  },
+  {
+   "path": "02_参考成品/src/data.js",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "data.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 5155,
+   "sha256": "8e7289e1b1ea7e76cf3d5d6dbbc215979b83ee3438cfaa62321f8659d01973ac"
+  },
+  {
+   "path": "02_参考成品/src/stats.js",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "stats.js",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 10293,
+   "sha256": "9231053c3a5c4e80967ef7e3164cbffdd1d75840c02a3cf02911321468f4791d"
+  },
+  {
+   "path": "02_参考成品/src/theme.css",
+   "kind": "02_ref_code",
+   "kind_desc": "参考成品·代码",
+   "name": "theme.css",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 12362,
+   "sha256": "ebc20e3e3c2db9bc7c07fd39fb346db4b705ca07b4cfef4c7eed984b1f4c76c0"
+  },
+  {
+   "path": "03_验收材料/README.md",
+   "kind": "03_acceptance_other",
+   "kind_desc": "验收材料",
+   "name": "README.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 2376,
+   "sha256": "b5ad960abd2f3f821b2a6424e572da94e7733cbc87cd82d8e6bfd27784581045"
+  },
+  {
+   "path": "03_验收材料/data/board-comparison.csv",
+   "kind": "03_verify_data",
+   "kind_desc": "验收数据·看板快照与去重对照",
+   "name": "board-comparison.csv",
+   "source": "公开看板快照（2026-12-28）/原创对照表",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 1160,
+   "sha256": "2c7a2a964b86bcb1867ef2a5c3ba3ee3a0fa5629cf48103d6fac640ee5e29cf6"
+  },
+  {
+   "path": "03_验收材料/data/board-snapshot.json",
+   "kind": "03_verify_data",
+   "kind_desc": "验收数据·看板快照与去重对照",
+   "name": "board-snapshot.json",
+   "source": "公开看板快照（2026-12-28）/原创对照表",
+   "license": "公开信息快照（CC0 类公开数据）",
+   "bytes": 272992,
+   "sha256": "21aacba62e1db06f1ec780c719684c7a87e38299a2cb091d5bff47a4d016e988"
+  },
+  {
+   "path": "03_验收材料/mapping.csv",
+   "kind": "03_mapping",
+   "kind_desc": "需求-Rubric-验证-证据映射",
+   "name": "mapping.csv",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 4760,
+   "sha256": "287f75bc3c7093bedfa95c7cc06683c4f2c9fc551a1b7ec43eb08b2e7038cac9"
+  },
+  {
+   "path": "03_验收材料/package-lock.json",
+   "kind": "03_acceptance_other",
+   "kind_desc": "验收材料",
+   "name": "package-lock.json",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 1208,
+   "sha256": "513398edbdaea67e9915ec8d40076c2094b3cdffb052db1ac3ac3fad57ef626e"
+  },
+  {
+   "path": "03_验收材料/package.json",
+   "kind": "03_acceptance_other",
+   "kind_desc": "验收材料",
+   "name": "package.json",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 693,
+   "sha256": "13ccea880ce0bc160be0f9280829f4ada3f3099113fc26380100cda60c844ea6"
+  },
+  {
+   "path": "03_验收材料/rubric.md",
+   "kind": "03_rubric",
+   "kind_desc": "验收 rubric",
+   "name": "rubric.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 9763,
+   "sha256": "776f03a65582972f9ddf890e782a500e0e560c37d4979d4fef951e94e8365798"
+  },
+  {
+   "path": "03_验收材料/verify/README.md",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "README.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 2667,
+   "sha256": "9ba122d1efb92a94897f51be04ac99bae3701a231052025891ad7f3730caf55b"
+  },
+  {
+   "path": "03_验收材料/verify/check-hashes.mjs",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "check-hashes.mjs",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 2665,
+   "sha256": "705db2ae15ef68c30d137c1492b6c4d651345baa682f0a89ab8ed08a386ab62f"
+  },
+  {
+   "path": "03_验收材料/verify/e2e.spec.mjs",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "e2e.spec.mjs",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 25166,
+   "sha256": "d2f0a665ccffb1bda6e7d2c0ca3de99f49d5efd1bb6757613fa8d7063dfb40d9"
+  },
+  {
+   "path": "03_验收材料/verify/export.mjs",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "export.mjs",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 6497,
+   "sha256": "79b6eb9394e2e98f6b839670239181cc7b757a5ef82a1cd6c643832c7d7016ab"
+  },
+  {
+   "path": "03_验收材料/verify/gen-expected.mjs",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "gen-expected.mjs",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 3439,
+   "sha256": "42fce85cf771e01b4cec125ff71b828924f6ebc614828475d12b2bf684a4d710"
+  },
+  {
+   "path": "03_验收材料/verify/golden/g1_default_1440x900.png",
+   "kind": "03_verify_golden",
+   "kind_desc": "验收基线·金图",
+   "name": "g1_default_1440x900.png",
+   "source": "由参考成品实跑生成",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 173597,
+   "sha256": "3426973080a3f3712e3a0e7b1f734c2df3a9f21c9e02b1297a916ea99807b9ba"
+  },
+  {
+   "path": "03_验收材料/verify/golden/g2_filter_c3fex_1440x900.png",
+   "kind": "03_verify_golden",
+   "kind_desc": "验收基线·金图",
+   "name": "g2_filter_c3fex_1440x900.png",
+   "source": "由参考成品实跑生成",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 170946,
+   "sha256": "a59146431f25c7d46a0cb825b5e95d11f8179ed4bd088d247642521a00b2b1dd"
+  },
+  {
+   "path": "03_验收材料/verify/golden/g3_empty_1440x900.png",
+   "kind": "03_verify_golden",
+   "kind_desc": "验收基线·金图",
+   "name": "g3_empty_1440x900.png",
+   "source": "由参考成品实跑生成",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 147993,
+   "sha256": "67da0b38687601af8de6933be5f45549e64a2fbed0c221bed7bad235cfe16bfc"
+  },
+  {
+   "path": "03_验收材料/verify/golden/g4_sort_score_desc_1440x900.png",
+   "kind": "03_verify_golden",
+   "kind_desc": "验收基线·金图",
+   "name": "g4_sort_score_desc_1440x900.png",
+   "source": "由参考成品实跑生成",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 114212,
+   "sha256": "c2a3b9ef5b510d057c0720050b2bb3deeff3f06268d59ef72b5bbb79332329b3"
+  },
+  {
+   "path": "03_验收材料/verify/golden/g5_tooltip_focus_1440x900.png",
+   "kind": "03_verify_golden",
+   "kind_desc": "验收基线·金图",
+   "name": "g5_tooltip_focus_1440x900.png",
+   "source": "由参考成品实跑生成",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 176393,
+   "sha256": "c4ccc38a98909e64dd0fb1be72e4a6d49164b0e825aa41dadddae0c703d43c6f"
+  },
+  {
+   "path": "03_验收材料/verify/golden/g6_mobile_375x812.png",
+   "kind": "03_verify_golden",
+   "kind_desc": "验收基线·金图",
+   "name": "g6_mobile_375x812.png",
+   "source": "由参考成品实跑生成",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 83285,
+   "sha256": "de80f3c860cb5ffca496de370c61b91fc09dba706f07104ba6a18f467142d986"
+  },
+  {
+   "path": "03_验收材料/verify/lib.mjs",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "lib.mjs",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 4147,
+   "sha256": "62617e30225f23bb19c3cbc2f247c1f5978afd3e52637e872b3d8b0aede9169d"
+  },
+  {
+   "path": "03_验收材料/verify/mapping.mjs",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "mapping.mjs",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 4510,
+   "sha256": "1275a98073642e1944abe618a4704f775b34f568257aff4a181af81daf0b54df"
+  },
+  {
+   "path": "03_验收材料/verify/metrics.mjs",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "metrics.mjs",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 8604,
+   "sha256": "05dbe12a48568962b4e54418f0bfcd358c61ea1d5d0352a47e503beb192a3fc4"
+  },
+  {
+   "path": "03_验收材料/verify/run-all.mjs",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "run-all.mjs",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 3434,
+   "sha256": "080a2bb7aa83f5b76a6fa7d7c07de2057138223433256127a3b0da4c9c967ba2"
+  },
+  {
+   "path": "03_验收材料/verify/uniqueness.mjs",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "uniqueness.mjs",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 4738,
+   "sha256": "e6f0d04691a4ab7bb2309e58101876c4ab18c6806d3736782c3c7004bf510ac7"
+  },
+  {
+   "path": "03_验收材料/verify/unit.test.mjs",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "unit.test.mjs",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 14499,
+   "sha256": "edae8373ec1a16978643ec7084e89cf097c0628a50ca2759f141b24f290f9a67"
+  },
+  {
+   "path": "03_验收材料/verify/visual-diff.mjs",
+   "kind": "03_verify_script",
+   "kind_desc": "验收脚本/配置",
+   "name": "visual-diff.mjs",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 5881,
+   "sha256": "2b18bc4e2d0b446d1a3a05ba07b7d72ae5dc84223d901c053be5e9ae78075c0d"
+  },
+  {
+   "path": "DATA_NOTICE.md",
+   "kind": "top_doc",
+   "kind_desc": "顶层说明/证据",
+   "name": "DATA_NOTICE.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 2321,
+   "sha256": "bdec0956761989b40ec78ae50b2862906d6d8e2a0f0b20b8b3be9bb5d5ce4f30"
+  },
+  {
+   "path": "EVIDENCE.md",
+   "kind": "top_doc",
+   "kind_desc": "顶层说明/证据",
+   "name": "EVIDENCE.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 6110,
+   "sha256": "b94bd18e8330eeae90757c9581030b144f2f7a240254560d7fb557497357c269"
+  },
+  {
+   "path": "LICENSE.txt",
+   "kind": "license",
+   "kind_desc": "许可证与授权说明",
+   "name": "LICENSE.txt",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 2033,
+   "sha256": "41a152c8f63cf38a664d8651d052dde0377a2ea57c3a545fb48e74ad0d1b4b2b"
+  },
+  {
+   "path": "README.md",
+   "kind": "top_doc",
+   "kind_desc": "顶层说明/证据",
+   "name": "README.md",
+   "source": "原创",
+   "license": "MIT + AI 训练/评测/改写授权（见 LICENSE.txt）",
+   "bytes": 6231,
+   "sha256": "e6c6284e6cd0c448cd97a0769f93d48a0d182a1c22fa96f400abfc15c7b8b610"
+  }
+ ]
+}

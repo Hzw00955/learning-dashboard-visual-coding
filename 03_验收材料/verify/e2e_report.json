@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "generated_at": "2026-12-28T10:45:30.379Z",
+  "browser": "chromium (Playwright headless)",
+  "viewport": "1440x900（T11 另测 375x812）",
+  "tests": 12,
+  "passed": 12,
+  "failed": 0,
+  "results": [
+    {
+      "name": "T1 载入与默认指标（状态、KPI、分页、数据台账）",
+      "ok": true
+    },
+    {
+      "name": "T2 六类图表数据与期望一致（直方图/箱线/趋势/雷达/热力/等级堆叠）",
+      "ok": true
+    },
+    {
+      "name": "T3 单维筛选（班级）即时联动 KPI/表格/趋势，取消后还原",
+      "ok": true
+    },
+    {
+      "name": "T4 四维组合筛选（班级+性别+考试+知识点）与单场缺口",
+      "ok": true
+    },
+    {
+      "name": "T5 空组合空态（KPI/图表/洞察/明细）",
+      "ok": true
+    },
+    {
+      "name": "T6 清空筛选恢复默认（复选框/排序/搜索/分页）",
+      "ok": true
+    },
+    {
+      "name": "T7 明细表搜索、排序、缺考置底、翻页",
+      "ok": true
+    },
+    {
+      "name": "T8 直方图分箱可调（5 / 15 箱）且总和不变",
+      "ok": true
+    },
+    {
+      "name": "T9 图表 tooltip：键盘 focus 可触发、Escape 关闭、hover 触发",
+      "ok": true
+    },
+    {
+      "name": "T10 导出：全量 CSV（BOM/列序/1080 行/回读）、四维筛选 CSV、1440×900 PNG",
+      "ok": true
+    },
+    {
+      "name": "T11 响应式：1440 与 375×812 无页面横向滚动，表格内部横滚",
+      "ok": true
+    },
+    {
+      "name": "T12 全程无 console/page 报错；参考成品零外部链接",
+      "ok": true
+    }
+  ],
+  "screenshots": [
+    "shot_01_default.png",
+    "shot_02_filter_c3fex.png",
+    "shot_03_empty.png",
+    "shot_04_sort_score_desc.png",
+    "shot_06_png_export.png",
+    "shot_05_mobile_375.png"
+  ],
+  "console_errors": [],
+  "page_errors": []
+}

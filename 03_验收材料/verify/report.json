@@ -1,0 +1,148 @@
+{
+ "generated_at": "2026-12-28T10:45:42.849Z",
+ "total_ms": 22073,
+ "env": {
+  "node": "v24.9.0",
+  "platform": "win32 10.0.26200 x64",
+  "cpus": 8
+ },
+ "pass": true,
+ "items": [
+  {
+   "name": "metrics",
+   "script": "verify/metrics.mjs",
+   "ok": true,
+   "exit": 0,
+   "ms": 390,
+   "report": "verify/metrics_report.json",
+   "report_ok": true,
+   "tail": [
+    "ok  清洗台账：原始 1090 行 → 有效 1080 / 非法 10 / 缺考 36",
+    "  ok  列序/词表：12 列固定顺序，班级 3 × 性别 2 × 考试 6 × 知识点 6",
+    "  ok  6 个筛选组合重算 = expected_metrics.json（记录数/人数/均分/中位数/标准差/比率/环比/展示串）",
+    "  ok  全量口径数值：179 人 / 1044 有效 / 均分 118.2 / 及格 92.7% / 优秀 51.9% / 环比 +3.5",
+    "  ok  图表聚合：直方图总和=1044；雷达 3 维；热力 18 格；等级分布合计=1044（有效成绩）",
+    "  ok  洞察口径：进步/退步各 5 人（≥2 场有效，并列按学号）；预警 13 人（个人均分 < 全体个人均分均值−1.5×样本σ，阈值 92.3）",
+    "  ok  期望文件与数据模块同源：expected_metrics.json 的 parse_stats/seed 可追溯",
+    "metrics.mjs — PASS  7/7"
+   ]
+  },
+  {
+   "name": "unit",
+   "script": "verify/unit.test.mjs",
+   "ok": true,
+   "exit": 0,
+   "ms": 514,
+   "report": "verify/report_unit.json",
+   "report_ok": true,
+   "tail": [
+    "  ok  U10 四维筛选：多选取交集；空组合为 0",
+    "  ok  U11 三能力雷达：排除缺考；单生满能力=100；均值与手算一致",
+    "  ok  U12 进步/退步 TOP5：≥2 场有效；首末差；并列按学号升序；与期望文件一致",
+    "  ok  U13 预警：低于个人均分均值 −1.5σ；样本/单生/零方差边界；与 expected 一致",
+    "  ok  U14 箱线图：四分位/须线/离群点；单样本与空数据",
+    "  ok  U15 热力图 / 等级分布 / 总览指标 / 缺失场次",
+    "  ok  U16 CSV 导出：固定列序、UTF-8 BOM、缺考空分、可回读",
+    "unit.test.mjs — 16 passed, 0 failed"
+   ]
+  },
+  {
+   "name": "e2e",
+   "script": "verify/e2e.spec.mjs",
+   "ok": true,
+   "exit": 0,
+   "ms": 8883,
+   "report": "verify/e2e_report.json",
+   "report_ok": true,
+   "tail": [
+    "  ok  T6 清空筛选恢复默认（复选框/排序/搜索/分页）",
+    "  ok  T7 明细表搜索、排序、缺考置底、翻页",
+    "  ok  T8 直方图分箱可调（5 / 15 箱）且总和不变",
+    "  ok  T9 图表 tooltip：键盘 focus 可触发、Escape 关闭、hover 触发",
+    "  ok  T10 导出：全量 CSV（BOM/列序/1080 行/回读）、四维筛选 CSV、1440×900 PNG",
+    "  ok  T11 响应式：1440 与 375×812 无页面横向滚动，表格内部横滚",
+    "  ok  T12 全程无 console/page 报错；参考成品零外部链接",
+    "e2e.spec.mjs — 12/12 passed, 0 failed"
+   ]
+  },
+  {
+   "name": "visual-diff",
+   "script": "verify/visual-diff.mjs",
+   "ok": true,
+   "exit": 0,
+   "ms": 7394,
+   "report": "verify/visual_report.json",
+   "report_ok": true,
+   "tail": [
+    "ok   g1_default_1440x900  diff=0.0000%  (0/1296000 px, maxDelta 0)",
+    "  ok   g2_filter_c3fex_1440x900  diff=0.0000%  (0/1296000 px, maxDelta 0)",
+    "  ok   g3_empty_1440x900  diff=0.0000%  (0/1296000 px, maxDelta 0)",
+    "  ok   g4_sort_score_desc_1440x900  diff=0.0000%  (0/1296000 px, maxDelta 0)",
+    "  ok   g5_tooltip_focus_1440x900  diff=0.0000%  (0/1296000 px, maxDelta 0)",
+    "  ok   g6_mobile_375x812  diff=0.0000%  (0/304500 px, maxDelta 0)",
+    "visual-diff.mjs — PASS  scenes=6 worst=0.0000%"
+   ]
+  },
+  {
+   "name": "export",
+   "script": "verify/export.mjs",
+   "ok": true,
+   "exit": 0,
+   "ms": 4135,
+   "report": "verify/export_report.json",
+   "report_ok": true,
+   "tail": [
+    "export.mjs — PASS",
+    "  CSV 全量: 暮课_学情看板_筛选结果_20261228-184540.csv 82734 bytes, 1081 lines",
+    "  CSV 筛选: 暮课_学情看板_筛选结果_20261228-184541.csv 12 lines",
+    "  PNG: 暮课_学情看板_1440x900_20261228-184541.png 1440x900, 180246 bytes, nonBg=80.6%"
+   ]
+  },
+  {
+   "name": "mapping",
+   "script": "verify/mapping.mjs",
+   "ok": true,
+   "exit": 0,
+   "ms": 235,
+   "report": "verify/mapping_report.json",
+   "report_ok": true,
+   "tail": [
+    "mapping rows=30, rubric items=24, checks=248, failed=0",
+    "mapping: PASS"
+   ]
+  },
+  {
+   "name": "uniqueness",
+   "script": "verify/uniqueness.mjs",
+   "ok": true,
+   "exit": 0,
+   "ms": 215,
+   "report": "verify/uniqueness_report.json",
+   "report_ok": true,
+   "tail": [
+    "OK   看板快照条目 ≥ 100（实际 100，fetched_at=2026-12-28T10:39:52.061Z）",
+    "OK   快照条目字段完整（id/title）",
+    "OK   无同名题：快照中「暮课 · 学情看板」出现次数 0",
+    "OK   快照中「教育成绩 · 数据看板 · 专家」同指纹单数量 = 0（应为 0）",
+    "OK   同场景同题型的已有单难度均非 expert（仅中等/困难）",
+    "same scene+type (non-expert): 10932(medium), 10950(hard)",
+    "report: 03_验收材料\\verify\\uniqueness_report.json",
+    "uniqueness: PASS"
+   ]
+  },
+  {
+   "name": "check-hashes",
+   "script": "verify/check-hashes.mjs",
+   "ok": true,
+   "exit": 0,
+   "ms": 281,
+   "report": "verify/hashes_report.json",
+   "report_ok": true,
+   "tail": [
+    "material rows: 62 · checked: 62 · bytes: 1693540",
+    "hashes: PASS"
+   ]
+  }
+ ],
+ "note": "本文件为本机一次完整运行的实际汇总；每个步骤的原始输出尾行与对应 *_report.json 均在 verify/ 下。验收环境需要 Node ≥ 20 与 Playwright Chromium（npm ci && npx playwright install chromium，仅 e2e/visual/export 需要）。"
+}

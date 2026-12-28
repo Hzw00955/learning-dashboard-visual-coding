@@ -1,0 +1,32 @@
+MIT License
+
+Copyright (c) 2026 暮课 · 学情看板 题包（作者：题包交付方）
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+附加授权说明（题包交付目的）
+- 本仓库全部代码、数据、文档、线框、分镜图、rubric 与自动化验收脚本均为本项目原创，或由本项目脚本直接生成；
+  数据为合成数据（seed 10965），不含真实学生、真实考试成绩、真实学校信息或个人隐私。
+- 明确授权：允许将本仓库全部内容用于 AI 模型的训练、评测、基准测试与改写加工（含翻译、拆分、再生成），
+  并允许在保留本许可证与来源说明的前提下再分发。无需另行取得书面许可。
+- 第三方依赖：无运行时第三方依赖；验收期开发依赖（playwright）仅在 03_验收材料 的 devDependencies 中声明，
+  不随题包再分发其源码，受其各自许可证约束。
+- 来源可追溯：所有文件逐一列于根目录 `素材清单.csv` 与 `素材清单.sha256`（SHA-256 可复核）。

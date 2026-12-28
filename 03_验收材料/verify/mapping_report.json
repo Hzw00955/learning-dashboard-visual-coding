@@ -1,0 +1,1027 @@
+{
+ "generated_at": "2026-12-28T10:45:42.315Z",
+ "mapping_rows": 30,
+ "rubric_items": 24,
+ "rubric_referenced": [
+  "AC4",
+  "AC5",
+  "F1",
+  "F10",
+  "F11",
+  "F12",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F9",
+  "Q1",
+  "Q3",
+  "Q4",
+  "Q5",
+  "Q6",
+  "V1",
+  "V2",
+  "V3",
+  "V4",
+  "V5",
+  "V6"
+ ],
+ "checks": [
+  {
+   "ok": true,
+   "msg": "mapping.csv 表头正确（requirement_id,requirement,rubric,verify,evidence）"
+  },
+  {
+   "ok": true,
+   "msg": "mapping.csv 覆盖 R1–R30 且无缺漏/重复（实际 30 行：R1…R30）"
+  },
+  {
+   "ok": true,
+   "msg": "R1–R30 每行 requirement / rubric / verify / evidence 均非空"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 V1"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 V2"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 V3"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 V4"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 V5"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 V6"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F1"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F2"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F3"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F4"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F5"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F6"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F7"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F8"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F9"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F10"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F11"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 F12"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 Q1"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 Q2"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 Q3"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 Q4"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 Q5"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 Q6"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 AC1"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 AC2"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 AC3"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 AC4"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 含条目 AC5"
+  },
+  {
+   "ok": true,
+   "msg": "rubric.md 所有条目均为「是/否」二元判定"
+  },
+  {
+   "ok": true,
+   "msg": "R1 至少引用 1 条 rubric（Q5 F12 V1）"
+  },
+  {
+   "ok": true,
+   "msg": "R1 引用的 rubric 条目 Q5 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R1 引用的 rubric 条目 F12 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R1 引用的 rubric 条目 V1 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R2 至少引用 1 条 rubric（F1 Q1）"
+  },
+  {
+   "ok": true,
+   "msg": "R2 引用的 rubric 条目 F1 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R2 引用的 rubric 条目 Q1 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R3 至少引用 1 条 rubric（F1 V2）"
+  },
+  {
+   "ok": true,
+   "msg": "R3 引用的 rubric 条目 F1 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R3 引用的 rubric 条目 V2 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R4 至少引用 1 条 rubric（F1 V1）"
+  },
+  {
+   "ok": true,
+   "msg": "R4 引用的 rubric 条目 F1 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R4 引用的 rubric 条目 V1 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R5 至少引用 1 条 rubric（F2 Q1）"
+  },
+  {
+   "ok": true,
+   "msg": "R5 引用的 rubric 条目 F2 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R5 引用的 rubric 条目 Q1 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R6 至少引用 1 条 rubric（F2）"
+  },
+  {
+   "ok": true,
+   "msg": "R6 引用的 rubric 条目 F2 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R7 至少引用 1 条 rubric（F3 Q1）"
+  },
+  {
+   "ok": true,
+   "msg": "R7 引用的 rubric 条目 F3 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R7 引用的 rubric 条目 Q1 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R8 至少引用 1 条 rubric（F3）"
+  },
+  {
+   "ok": true,
+   "msg": "R8 引用的 rubric 条目 F3 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R9 至少引用 1 条 rubric（F4 V3）"
+  },
+  {
+   "ok": true,
+   "msg": "R9 引用的 rubric 条目 F4 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R9 引用的 rubric 条目 V3 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R10 至少引用 1 条 rubric（F5 V3）"
+  },
+  {
+   "ok": true,
+   "msg": "R10 引用的 rubric 条目 F5 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R10 引用的 rubric 条目 V3 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R11 至少引用 1 条 rubric（F6 V3）"
+  },
+  {
+   "ok": true,
+   "msg": "R11 引用的 rubric 条目 F6 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R11 引用的 rubric 条目 V3 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R12 至少引用 1 条 rubric（F5 V3）"
+  },
+  {
+   "ok": true,
+   "msg": "R12 引用的 rubric 条目 F5 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R12 引用的 rubric 条目 V3 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R13 至少引用 1 条 rubric（F7 V3）"
+  },
+  {
+   "ok": true,
+   "msg": "R13 引用的 rubric 条目 F7 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R13 引用的 rubric 条目 V3 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R14 至少引用 1 条 rubric（F7 V3）"
+  },
+  {
+   "ok": true,
+   "msg": "R14 引用的 rubric 条目 F7 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R14 引用的 rubric 条目 V3 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R15 至少引用 1 条 rubric（F8）"
+  },
+  {
+   "ok": true,
+   "msg": "R15 引用的 rubric 条目 F8 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R16 至少引用 1 条 rubric（F8）"
+  },
+  {
+   "ok": true,
+   "msg": "R16 引用的 rubric 条目 F8 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R17 至少引用 1 条 rubric（F9）"
+  },
+  {
+   "ok": true,
+   "msg": "R17 引用的 rubric 条目 F9 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R18 至少引用 1 条 rubric（F10）"
+  },
+  {
+   "ok": true,
+   "msg": "R18 引用的 rubric 条目 F10 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R19 至少引用 1 条 rubric（F10）"
+  },
+  {
+   "ok": true,
+   "msg": "R19 引用的 rubric 条目 F10 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R20 至少引用 1 条 rubric（F9）"
+  },
+  {
+   "ok": true,
+   "msg": "R20 引用的 rubric 条目 F9 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R21 至少引用 1 条 rubric（V5）"
+  },
+  {
+   "ok": true,
+   "msg": "R21 引用的 rubric 条目 V5 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R22 至少引用 1 条 rubric（F11 Q4）"
+  },
+  {
+   "ok": true,
+   "msg": "R22 引用的 rubric 条目 F11 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R22 引用的 rubric 条目 Q4 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R23 至少引用 1 条 rubric（F11 Q4）"
+  },
+  {
+   "ok": true,
+   "msg": "R23 引用的 rubric 条目 F11 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R23 引用的 rubric 条目 Q4 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R24 至少引用 1 条 rubric（V6 F12）"
+  },
+  {
+   "ok": true,
+   "msg": "R24 引用的 rubric 条目 V6 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R24 引用的 rubric 条目 F12 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R25 至少引用 1 条 rubric（V4 Q3）"
+  },
+  {
+   "ok": true,
+   "msg": "R25 引用的 rubric 条目 V4 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R25 引用的 rubric 条目 Q3 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R26 至少引用 1 条 rubric（V1 V2 V5）"
+  },
+  {
+   "ok": true,
+   "msg": "R26 引用的 rubric 条目 V1 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R26 引用的 rubric 条目 V2 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R26 引用的 rubric 条目 V5 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R27 至少引用 1 条 rubric（Q6）"
+  },
+  {
+   "ok": true,
+   "msg": "R27 引用的 rubric 条目 Q6 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R28 至少引用 1 条 rubric（Q1）"
+  },
+  {
+   "ok": true,
+   "msg": "R28 引用的 rubric 条目 Q1 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R29 至少引用 1 条 rubric（V1）"
+  },
+  {
+   "ok": true,
+   "msg": "R29 引用的 rubric 条目 V1 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R30 至少引用 1 条 rubric（AC4 AC5 Q5）"
+  },
+  {
+   "ok": true,
+   "msg": "R30 引用的 rubric 条目 AC4 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R30 引用的 rubric 条目 AC5 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R30 引用的 rubric 条目 Q5 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R1 verify 写法可解析（e2e.spec.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R1 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R1 verify 写法可解析（export.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R1 验证脚本 export.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R1 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R1 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R2 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R2 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R2 verify 写法可解析（unit.test.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R2 验证脚本 unit.test.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R3 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R3 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R3 verify 写法可解析（unit.test.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R3 验证脚本 unit.test.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R3 verify 写法可解析（e2e.spec.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R3 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R4 verify 写法可解析（e2e.spec.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R4 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R5 verify 写法可解析（e2e.spec.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R5 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R5 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R5 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R6 verify 写法可解析（e2e.spec.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R6 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R7 verify 写法可解析（e2e.spec.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R7 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R7 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R7 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R8 verify 写法可解析（e2e.spec.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R8 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R8 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R8 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R9 verify 写法可解析（e2e.spec.mjs T8）"
+  },
+  {
+   "ok": true,
+   "msg": "R9 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R9 verify 写法可解析（unit.test.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R9 验证脚本 unit.test.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R10 verify 写法可解析（e2e.spec.mjs T2/T3/T4）"
+  },
+  {
+   "ok": true,
+   "msg": "R10 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R11 verify 写法可解析（e2e.spec.mjs T2/T4）"
+  },
+  {
+   "ok": true,
+   "msg": "R11 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R11 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R11 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R12 verify 写法可解析（e2e.spec.mjs T2/T4）"
+  },
+  {
+   "ok": true,
+   "msg": "R12 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R12 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R12 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R13 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R13 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R13 verify 写法可解析（e2e.spec.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R13 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R14 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R14 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R14 verify 写法可解析（e2e.spec.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R14 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R15 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R15 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R16 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R16 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R17 verify 写法可解析（e2e.spec.mjs T7）"
+  },
+  {
+   "ok": true,
+   "msg": "R17 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R18 verify 写法可解析（e2e.spec.mjs T7）"
+  },
+  {
+   "ok": true,
+   "msg": "R18 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R19 verify 写法可解析（e2e.spec.mjs T7）"
+  },
+  {
+   "ok": true,
+   "msg": "R19 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R20 verify 写法可解析（e2e.spec.mjs T7）"
+  },
+  {
+   "ok": true,
+   "msg": "R20 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R21 verify 写法可解析（e2e.spec.mjs T9）"
+  },
+  {
+   "ok": true,
+   "msg": "R21 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R22 verify 写法可解析（export.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R22 验证脚本 export.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R22 verify 写法可解析（e2e.spec.mjs T10）"
+  },
+  {
+   "ok": true,
+   "msg": "R22 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R23 verify 写法可解析（export.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R23 验证脚本 export.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R23 verify 写法可解析（e2e.spec.mjs T10）"
+  },
+  {
+   "ok": true,
+   "msg": "R23 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R24 verify 写法可解析（e2e.spec.mjs T5/T6）"
+  },
+  {
+   "ok": true,
+   "msg": "R24 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R25 verify 写法可解析（e2e.spec.mjs T11）"
+  },
+  {
+   "ok": true,
+   "msg": "R25 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R25 verify 写法可解析（visual-diff.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R25 验证脚本 visual-diff.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R26 verify 写法可解析（visual-diff.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R26 验证脚本 visual-diff.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R26 verify 写法可解析（e2e.spec.mjs T9/T11）"
+  },
+  {
+   "ok": true,
+   "msg": "R26 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R27 verify 写法可解析（unit.test.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R27 验证脚本 unit.test.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R27 verify 写法可解析（e2e.spec.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R27 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R28 verify 写法可解析（metrics.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R28 验证脚本 metrics.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R28 verify 写法可解析（unit.test.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R28 验证脚本 unit.test.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R29 verify 写法可解析（e2e.spec.mjs T1）"
+  },
+  {
+   "ok": true,
+   "msg": "R29 验证脚本 e2e.spec.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R30 verify 写法可解析（uniqueness.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R30 验证脚本 uniqueness.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R30 verify 写法可解析（check-hashes.mjs）"
+  },
+  {
+   "ok": true,
+   "msg": "R30 验证脚本 check-hashes.mjs 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R1 证据 02_参考成品/index.html 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R1 证据 02_参考成品/src 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R1 证据 report.json 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R2 证据 01_输入素材/data/students_scores.csv 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R2 证据 01_输入素材/data/expected_metrics.json 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R3 证据 verify/screenshots/shot_01_default.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R4 证据 verify/screenshots/shot_01_default.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R5 证据 verify/report.json 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R6 证据 verify/screenshots/shot_02_filter_c3fex.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R7 证据 verify/screenshots/shot_01_default.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R8 证据 verify/screenshots/shot_01_default.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R9 证据 verify/report.json 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R10 证据 02_参考成品/src/charts/boxplot.js 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R11 证据 verify/screenshots/shot_02_filter_c3fex.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R12 证据 02_参考成品/src/charts/radar.js 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R13 证据 01_输入素材/data/expected_metrics.json 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R14 证据 01_输入素材/data/expected_metrics.json 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R15 证据 verify/screenshots/shot_01_default.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R16 证据 01_输入素材/data/expected_metrics.json 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R17 证据 verify/screenshots/shot_01_default.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R18 证据 verify/screenshots/shot_04_sort_score_desc.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R19 证据 verify/screenshots/shot_04_sort_score_desc.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R20 证据 verify/screenshots/shot_01_default.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R21 证据 verify/golden/g5_tooltip_focus_1440x900.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R22 证据 verify/export_report.json 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R23 证据 verify/export_report.json 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R24 证据 verify/screenshots/shot_03_empty.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R25 证据 verify/screenshots/shot_05_mobile_375.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R26 证据 01_输入素材/design/tokens.json 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R27 证据 EVIDENCE.md 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R28 证据 01_输入素材/data/expected_metrics.json 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R29 证据 verify/screenshots/shot_01_default.png 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R30 证据 LICENSE.txt 存在"
+  },
+  {
+   "ok": true,
+   "msg": "R30 证据 素材清单.csv 存在"
+  }
+ ],
+ "pass": true
+}
